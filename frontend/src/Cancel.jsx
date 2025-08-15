@@ -1,0 +1,12 @@
+import React from "react";
+
+function Cancel() {
+  return (
+    <div>
+      <h2>Payment Canceled</h2>
+      <p>Your payment was canceled.</p>
+    </div>
+  );
+}
+
+export default Cancel;
